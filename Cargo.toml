@@ -1,9 +1,8 @@
 [package]
 name = "rocket_oauth2"
-version = "0.5.1-rc.1"
+version = "0.5.1"
 description = "OAuth2 for Rocket applications"
 documentation = "https://docs.rs/rocket_oauth2/"
-homepage = "https://github.com/jebrosen/rocket_oauth2"
 repository = "https://github.com/jebrosen/rocket_oauth2"
 authors = ["Jeb Rosen <jeb@jebrosen.com>"]
 license = "MIT/Apache-2.0"
